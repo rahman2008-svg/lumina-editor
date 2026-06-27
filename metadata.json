@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Editor",
+  "description": "Lumina Editor is a fully offline, professional-grade photo editor featuring premium filters, fine adjustments, curves, cropping, light leaks, and custom preset recipes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
